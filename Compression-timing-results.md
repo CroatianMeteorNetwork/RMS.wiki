@@ -13,9 +13,15 @@
 
 ## Odroid C1
 ### Specifications
+* CPU: Amlogic S805: Quad Core Cortex-A5 processor
+* RAM: Samsung K4B4G1646D: 1GBG DDR3 (512MByte x 2)
+* GPU: Dual Core Mali™-450
 
 ### Results
-
+* Black: 10.0025033832
+* White: 10.6994848251
+* Uniform noise: 7.13729599714
+* Gaussian noise: 7.12127271891
 
 ## Lenovo G70-70
 Results when running on laptop, for comparison purposes.

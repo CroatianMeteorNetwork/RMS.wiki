@@ -1,5 +1,3 @@
-This page provides timing of compression algorithm on various machines.
-
 ## Raspberry Pi 2 overclocked
 ### Specifications
 * 1000MHz ARM A7

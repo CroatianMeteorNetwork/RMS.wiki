@@ -6,6 +6,7 @@ This page provides timing of compression algorithm on various machines.
 * 500MHz core
 * 500MHz SDRAM 1GB
 * 2 overvolt
+
 ### Results
 * Black: 11.227778089
 * White: 11.2092936873
@@ -19,9 +20,11 @@ This page provides timing of compression algorithm on various machines.
 
 
 ## Lenovo G70-70
+Results when running on laptop, for comparison purposes.
 ### Specifications
 * Intel Core i7-4510U 2.0 GHz
 * 8 GB DDR3 SDRAM
+
 ### Results
 * Black: 0.585392045975
 * White: 0.572506654263

@@ -16,7 +16,7 @@ Timings of compression algorithm (commit 2c3d40629436195ff17db0490d1638e17935834
 ## Odroid C1
 ### Specifications
 * CPU: Amlogic S805: Quad Core Cortex-A5 processor
-* RAM: Samsung K4B4G1646D: 1GBG DDR3 (512MByte x 2)
+* RAM: Samsung K4B4G1646D: 1GB DDR3 (512MByte x 2)
 * GPU: Dual Core Mali™-450
 
 ### Results

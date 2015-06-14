@@ -25,6 +25,15 @@ Timings of compression algorithm (commit b2c74933c56a1bbb20b4ab8dc07633cfa07baee
 * Uniform noise: 6.6591714263
 * Gaussian noise: 6.57893035412
 
+## Orange Pi mini 2
+### Specifications
+* CPU: H3 Quad-core Cortex-A7 @ 1.6GHz
+* GPU: Mali400MP2 GPU @ 600MHz
+* RAM: SDRAM 1GB DDR3 (shared with GPU)
+
+### Results
+Overheats and crashes... Yet to test with underclocked device.
+
 ## Lenovo G70-70
 Results when running on laptop, for comparison purposes.
 ### Specifications

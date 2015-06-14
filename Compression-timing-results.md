@@ -1,4 +1,4 @@
-Timings of compression algorithm (commit 2c3d40629436195ff17db0490d1638e17935834b).
+Timings of compression algorithm (commit b2c74933c56a1bbb20b4ab8dc07633cfa07baee0).
 
 ## Raspberry Pi 2 overclocked
 ### Specifications
@@ -8,10 +8,10 @@ Timings of compression algorithm (commit 2c3d40629436195ff17db0490d1638e17935834
 * 2 overvolt
 
 ### Results
-* Black: 9.01865512133
-* White: 9.06784806252
-* Uniform noise: 5.89159574509
-* Gaussian noise: 5.97468113899
+* Black: 8.73863104582
+* White: 8.76723893881
+* Uniform noise: 5.86915056705
+* Gaussian noise: 5.91771484613
 
 ## Odroid C1
 ### Specifications
@@ -20,10 +20,10 @@ Timings of compression algorithm (commit 2c3d40629436195ff17db0490d1638e17935834
 * GPU: Dual Core Mali™-450
 
 ### Results
-* Black: 8.40023972988
-* White: 8.31348501444
-* Uniform noise: 6.74678772688
-* Gaussian noise: 6.42181926966
+* Black: 8.0716694355
+* White: 8.53211737871
+* Uniform noise: 6.6591714263
+* Gaussian noise: 6.57893035412
 
 ## Lenovo G70-70
 Results when running on laptop, for comparison purposes.
@@ -32,7 +32,7 @@ Results when running on laptop, for comparison purposes.
 * 8 GB DDR3 SDRAM
 
 ### Results
-* Black: 0.451673340797
-* White: 0.448099315166
-* Uniform noise: 0.373574197292
-* Gaussian noise: 0.369194042683
+* Black: 0.439048445225
+* White: 0.43567276001
+* Uniform noise: 0.373895847797
+* Gaussian noise: 0.391419541836
